@@ -423,3 +423,7 @@ gha-creds-*.json
 docker/validation/logs/
 docker/validation/results.jsonl
 docker/.env
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
