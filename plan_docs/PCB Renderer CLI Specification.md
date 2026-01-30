@@ -1,6 +1,6 @@
-**Application Implementation Specification: PCB Renderer CLI**
+# **Application Implementation Specification: PCB Renderer CLI**
 
-### **New Application**
+## **New Application**
 
 **App Title:** PCB Board Renderer CLI
 
@@ -28,15 +28,28 @@ The PCB Renderer serves as a bridge between raw ECAD data and visual verificatio
 
 ### **Document Links**
 
+**IMPORTANT**: READ ALL OF THESE DOCUMENTS COMPLETELY when making plans. DO NOT rely on the current spec file alone.
+
+This spec file is only a summary and guide for all of the comprehensive info and details contained in the following docs.
+
 * [Architecture Guide](https://www.google.com/search?q=./architecture_guide.md)  
 * [Design Plan](https://www.google.com/search?q=./claude-code_design.md)  
 * [Development Plan](https://www.google.com/search?q=./development_plan.md)  
 * [Implementation Guide](https://www.google.com/search?q=./implementation_guide.md)  
 * [Challenge Requirements](https://www.google.com/search?q=./Quilter%2520Backend%2520Engineer%2520Code%2520Challenge%25201-27.pdf)
 
+* [Example JSON ECAD Board Design INUT FILES](./boards/)
+
+(You don't have to read all board designs. Choose four (4) and inspect them)
+
+**STOP**: Did you read all of the documents completely that are directly above?
+
+* NO? --> **Stop** and go read them!
+* YES? -->  Good job. Continue.
+
 ### ---
 
-**Requirements**
+### **Requirements**
 
 #### **Features**
 
@@ -114,9 +127,9 @@ The PCB Renderer serves as a bridge between raw ECAD data and visual verificatio
    * Board orientation matches the input coordinates (Origin at 0,0 or specified datum).  
 4. **Performance/Review:** The codebase is structured and documented such that a reviewer can verify the logic and run the tests within **20 minutes**.
 
-### ---
+---
 
-**Technology Stack**
+### **Technology Stack**
 
 #### **Language**
 
@@ -164,7 +177,7 @@ The PCB Renderer serves as a bridge between raw ECAD data and visual verificatio
 
 #### **GitHub**
 
-* **Repo:** https://github.com/\[user\]/pcb-renderer  
+* **Repo:** <https://github.com/\[user\]/pcb-renderer>  
 * **Branch:** main  
 * **CI/CD:** GitHub Actions workflow (ci.yml) that runs:  
   1. uv sync (Install deps)  
@@ -179,9 +192,9 @@ The PCB Renderer serves as a bridge between raw ECAD data and visual verificatio
 4. **Validation Logic:** A distinct module demonstrating the logic for catching the 14 invalid board states.  
 5. **Rendered Artifacts:** Example SVGs generated from the provided board\*.json files.
 
-### ---
+---
 
-**Specific Implementation Details (from Challenge Context)**
+### **Specific Implementation Details (from Challenge Context)**
 
 #### **Validation Logic (The "14 Invalid Boards")**
 
